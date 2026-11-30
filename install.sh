@@ -28,6 +28,16 @@ for c in aerospace sketchybar borders yazi starship.toml ghostty; do
   ln -sfn "$DOTFILES/config/$c" "$target"
 done
 
+# 3b. Herdr: solo lo propio, archivo por archivo (el resto de ~/.config/herdr-app es estado de la app)
+for src in "$DOTFILES"/config/herdr-app/*.json "$DOTFILES"/config/herdr-app/{layouts,themes,mods}/*; do
+  target="$HOME/.config/herdr-app/${src#"$DOTFILES/config/herdr-app/"}"
+  mkdir -p "$(dirname "$target")"
+  if [ -e "$target" ] && [ ! -L "$target" ]; then
+    mv "$target" "$target.bak.$(date +%Y%m%d-%H%M%S)"
+  fi
+  ln -sfn "$src" "$target"
+done
+
 # 4a. Shell base: debe ir al INICIO de ~/.zshrc (hace compinit)
 line='[ -f ~/dotfiles/zsh/shell.zsh ] && source ~/dotfiles/zsh/shell.zsh'
 if ! grep -qxF "$line" "$HOME/.zshrc" 2>/dev/null; then

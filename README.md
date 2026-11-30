@@ -23,6 +23,7 @@ Luego: dar permiso de Accesibilidad a AeroSpace y ejecutar `gh auth login`.
 | `config/yazi/`                    | `~/.config/yazi`             |
 | `config/starship.toml`            | `~/.config/starship.toml`    |
 | `config/ghostty/`                 | `~/.config/ghostty`          |
+| `config/herdr-app/*`              | `~/.config/herdr-app/*` (cada archivo y mod por separado) |
 | `zsh/shell.zsh`                   | al inicio de `~/.zshrc`      |
 | `zsh/sketchybar.zsh`              | cargado desde `~/.zshrc`     |
 | `Brewfile`                        | dependencias (`brew bundle`) |
@@ -60,7 +61,10 @@ Replica la integración zsh de [Kaku](https://github.com/tw93/Kaku) sin depender
 
 ## Notas
 
-- Esquema de color: **Catppuccin Macchiato** en todo (SketchyBar, Borders, Ghostty, Starship, yazi, delta).
+- Esquema de color: **Catppuccin Macchiato** en todo (SketchyBar, Borders, Ghostty, Starship, yazi, delta, Herdr).
   `config/sketchybar/colors.sh` es la paleta base; `bordersrc` la carga directamente.
+
+- Herdr: solo se versiona lo propio (tema `catppuccin-macchiato`, layouts `dynamic-board`/`rts-command`, mods `dynamic-board*` y `ai-usage`, `settings.json`, `keys.json`). El resto de `~/.config/herdr-app` es estado de la app o lo que trae Herdr, y no se enlaza.
+  Los mods `dynamic-board*` vienen de [Isitea/herdr-dynamic-board](https://github.com/Isitea/herdr-dynamic-board) (Apache 2.0; licencias en cada mod). `ai-usage` necesita `~/Development/Personal/quota/quota.py`, que no está en este repo.
 
 - macOS 27: `MenuBarAgent` capta clics en la franja superior, por eso SketchyBar usa `topmost=on` + `ctrl-alt-s`.

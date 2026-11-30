@@ -1,3 +1,5 @@
 *.bak
 .DS_Store
 CLAUDE.md
+# Tipos generados por gpui-shell para el editor
+config/herdr-app/mods/*/gpui-kit.d.ts
