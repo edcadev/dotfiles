@@ -1,5 +1,5 @@
 #!/bin/bash
 # Colores de la paleta Catppuccin Macchiato de SketchyBar (única fuente: colors.sh).
-# activo = text, inactivo = surface0. window_state.sh (sketchybar) cambia active_color según layout.
+# activo = lavender, inactivo = surface0. window_state.sh (sketchybar) cambia active_color según layout.
 source "$HOME/.config/sketchybar/colors.sh"
-borders style=round width=2.0 hidpi=off active_color=$WHITE inactive_color=0xff363a4f
+borders style=round width=4.0 hidpi=off active_color=$LAVENDER inactive_color=0xff363a4f

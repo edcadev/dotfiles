@@ -10,6 +10,7 @@ export YELLOW=0xffeed49f
 export ORANGE=0xfff5a97f
 export MAGENTA=0xffc6a0f6
 export GREY=0xff939ab7
+export LAVENDER=0xffb7bdf8
 
 # General bar colors
 export BAR_COLOR=0xff24273a
