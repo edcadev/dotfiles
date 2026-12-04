@@ -126,9 +126,6 @@ gaps.outer.right      = 10
     if.app-name-regex-substring = '^(LuLu|Vimac|Calculator|Calculadora|Software Update|Dictionary|Diccionario|VLC|System Preferences|System Settings|Ajustes del Sistema|zoom.us|Photo Booth|Archive Utility|Utilidad de Archivo|Python|LibreOffice|App Store|Steam|Alfred|Activity Monitor|Monitor de Actividad|Disk Utility|Utilidad de Discos|Keka)$'
     run = 'layout floating'
 [[on-window-detected]]
-    if.app-id = 'com.apple.finder'
-    run = 'layout floating'
-[[on-window-detected]]
     if.app-id = 'com.apple.Safari'
     if.window-title-regex-substring = '^(General|(Tab|Password|Website|Extension)s|AutoFill|Se(arch|curity)|Privacy|Advance)$'
     run = 'layout floating'
