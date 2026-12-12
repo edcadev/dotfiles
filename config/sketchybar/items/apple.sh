@@ -6,7 +6,7 @@ POPUP_CLICK_SCRIPT="sketchybar --set \$NAME popup.drawing=toggle"
 apple_logo=(
   icon=$APPLE
   icon.font="$FONT:Black:16.0"
-  icon.color=$GREEN
+  icon.color=$LAVENDER
   padding_right=15
   label.drawing=off
   click_script="$POPUP_CLICK_SCRIPT"
@@ -36,6 +36,13 @@ apple_sleep=(
   click_script="$POPUP_OFF; pmset sleepnow"
 )
 
+# Diálogo nativo de confirmación: evita reiniciar por un clic accidental
+apple_restart=(
+  icon=$RESTART
+  label="Restart"
+  click_script="$POPUP_OFF; osascript -e 'tell application \"loginwindow\" to «event aevtrrst»'"
+)
+
 # Diálogo nativo de confirmación: evita apagar por un clic accidental
 apple_power=(
   icon=$POWER
@@ -57,6 +64,9 @@ sketchybar --add item apple.logo left                  \
                                                        \
            --add item apple.sleep popup.apple.logo     \
            --set apple.sleep "${apple_sleep[@]}"       \
+                                                       \
+           --add item apple.restart popup.apple.logo   \
+           --set apple.restart "${apple_restart[@]}"   \
                                                        \
            --add item apple.power popup.apple.logo     \
            --set apple.power "${apple_power[@]}"
