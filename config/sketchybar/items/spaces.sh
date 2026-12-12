@@ -9,7 +9,7 @@ do
   space=(
     icon=$sid
     icon.padding_left=10
-    icon.padding_right=15
+    icon.padding_right=10
     padding_left=2
     padding_right=2
     label.padding_right=20
