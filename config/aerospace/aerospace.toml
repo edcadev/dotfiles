@@ -101,6 +101,10 @@ gaps.outer.right      = 8
     run = 'move-node-to-workspace M'
 
 [[on-window-detected]]
+    if.app-id = 'dev.nori.desktop'
+    run = 'move-node-to-workspace M'
+
+[[on-window-detected]]
     if.app-id = 'com.microsoft.Word'
     run = 'move-node-to-workspace O'
 
