@@ -83,6 +83,7 @@ gaps.outer.right      = 8
 
 [mode.service.binding]
     esc = ['reload-config', 'mode main']
+    shift-r = ['mode main', 'exec-and-forget ~/.config/aerospace/restart.sh']  # reinicio tras cambiar de monitor
     r = ['flatten-workspace-tree', 'mode main']
     f = ['layout floating tiling', 'mode main', 'exec-and-forget sketchybar --trigger aerospace_workspace_change']
     backspace = ['close-all-windows-but-current', 'mode main']
